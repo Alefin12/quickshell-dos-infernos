@@ -4,26 +4,28 @@ import Quickshell
 import QtQuick.Effects
 
 Item{
-    id:root
+id:root
+
+property var radiusNumber: null
 Layout.preferredWidth: myRectangle.width
 Layout.preferredHeight: myRectangle.height
 RectangularShadow {
     anchors.fill: myRectangle
     offset.x: 0
-    offset.y: 2
+    offset.y: 1
     radius: myRectangle.radius
     blur: 3
     spread: 2
-    color: Qt.darker(myRectangle.color, 1.6)
+    color: Qt.darker(Colors.md3.primary, 1.5)
 }
 Rectangle {
     id: myRectangle
     implicitWidth: 60
     implicitHeight: 20
-    color: Colors.md3.on_primary_container
+    color:  Qt.darker(Colors.md3.on_primary,0.5)
     border.color: Colors.md3.primary_fixed_dim
-    border.width: 1
-    radius: 6
+    border.width: 0
+    radius: radiusNumber
 
     RowLayout {
         anchors.fill: parent
@@ -31,7 +33,7 @@ Rectangle {
         Text {
             Layout.alignment: Qt.AlignCenter
             text: Qt.formatDateTime(clock.date, "hh:mm")
-            color: Colors.md3.primary_fixed_dim
+            color: Colors.md3.primary
                 font {
             pixelSize: 12
         }
@@ -46,5 +48,11 @@ Rectangle {
 
     }
 
+}
+
+MouseArea {
+    anchors.fill: myRectangle
+    cursorShape: Qt.PointingHandCursor
+    onClicked: island.togglePopup("calendar", undefined, myRectangle)
 }
 }

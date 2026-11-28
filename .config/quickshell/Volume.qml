@@ -6,18 +6,33 @@ import QtQuick.Effects
 
 Item {
     id: root
-    property bool isMenuOpen: menuLoader.active
-    property var bar: null          // NEW — panel window reference for popup anchoring
+    readonly property bool isMenuOpen: island.activePopup === "volume"
+    property var bar: null
+    property var radiusNumber: null
+        property bool recentlyChanged: false
+
+    Timer {
+        id: recentTimer
+        interval: 1000
+        onTriggered: root.recentlyChanged = false
+    }
+    Connections {
+        target: volumeControl
+        function onVolChanged() {
+            root.recentlyChanged = true;
+            recentTimer.restart();
+        }
+    }
     implicitWidth: volumeControl.implicitWidth
     implicitHeight: volumeControl.implicitHeight
     Layout.preferredWidth: volumeControl.implicitWidth
     Layout.preferredHeight: volumeControl.implicitHeight
-    MouseArea {                  // NEW
+    MouseArea {
             anchors.centerIn: volumeControl
             width: volumeControl.width
             height: volumeControl.height
             cursorShape: Qt.PointingHandCursor
-            onClicked: menuLoader.active = true
+            onClicked: island.togglePopup("volume", undefined, volumeControl)
         }
 
 
@@ -25,21 +40,19 @@ Item {
     RectangularShadow {
         anchors.fill: volumeControl
         offset.x: 0
-        offset.y: 2
+        offset.y: 1
         radius: volumeControl.radius
         blur: 3
         spread: 2
-        color: Qt.darker(volumeControl.color, 1.6)
+        color: Qt.darker(Colors.md3.primary, 1.5)
     }
 
     Rectangle {
         id: volumeControl
         implicitWidth: childrenRect.width
         implicitHeight: 20
-        color: Colors.md3.on_primary_container
-        border.color: Colors.md3.primary_fixed_dim
-        border.width: 1
-        radius: 6
+        color: Qt.darker(Colors.md3.on_primary, 0.5)
+        radius: radiusNumber
         property var sink: Pipewire.defaultAudioSink
         readonly property bool ready: sink && sink.ready
         readonly property bool muted: ready && sink.audio.muted
@@ -57,13 +70,13 @@ Item {
                     return volumeControl.vol + "%";
                 }
                 font.pixelSize: 12
-                color: Colors.md3.primary_fixed_dim
+                color:Colors.md3.primary
             }
 
             Rectangle {
                 Layout.preferredHeight: 2
                 Layout.preferredWidth: volumeControl.vol / 1
-                color: Colors.md3.primary_fixed_dim
+                color: Colors.md3.primary
                 Layout.rightMargin: 10
                 Behavior on Layout.preferredWidth {
                     NumberAnimation { duration: 200; easing.type: Easing.OutCurve }
@@ -75,15 +88,5 @@ Item {
             }
         }
 
-    }
-        Loader {                          // NEW
-        id: menuLoader
-        active: false
-        sourceComponent: VolumeMenu {
-            anchorItem: root
-            bar: root.bar
-            visible: true
-            onVisibleChanged: if (!visible) menuLoader.active = false
-        }
     }
 }

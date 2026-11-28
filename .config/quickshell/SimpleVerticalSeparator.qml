@@ -7,8 +7,9 @@ import Quickshell.Widgets
 
 
 Rectangle{
+    property var radiusNumber: null
     width: 2
     height: 5
-    radius: 30
-    color: Qt.darker(Colors.md3.primary_container, 0.4)
+    radius: radiusNumber
+    color:  Qt.darker(Colors.md3.on_primary, 0.3)
 }

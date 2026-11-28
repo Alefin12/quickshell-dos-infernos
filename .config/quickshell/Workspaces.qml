@@ -5,20 +5,27 @@ import Quickshell
 import Quickshell.Hyprland
 import QtQuick.Effects
 Item{
-    Layout.preferredWidth: work2.width
+    id: workspace
+    Layout.preferredWidth: !work2.isFocusedMonitor ? work2.width * 0.60 : work2.width
+    property var radiusNumber: null
     Layout.preferredHeight: work2.height
+    transform: Scale{
+        origin.x: workspace.width / 6 
+        origin.y: work2.height / 2
+        xScale: !work2.isFocusedMonitor ? 0.60 : 1
+        yScale: !work2.isFocusedMonitor ? 0.60 : 1
+    }
 RectangularShadow {
     anchors.fill: work2
     offset.x: 0
-    offset.y: 2
+    offset.y: 1
     radius: work2.radius
     blur: 3
-    spread: 2
-    color: Qt.darker(work2.color, 1.6)
+    spread: 1
+    color:!work2.isFocusedMonitor ? "transparent " : Qt.darker(Colors.md3.primary, 1.5)
 }
 Rectangle {
     id: work2
-
     // NOTE: requires `follow_mouse` enabled in your Hyprland config for
     // Hyprland.focusedMonitor to update in real time as the cursor moves
     // between monitors (rather than only on window focus changes).
@@ -36,13 +43,10 @@ Rectangle {
         return w;
     }
 
-    implicitWidth: targetContentWidth + 20
+    implicitWidth: !work2.isFocusedMonitor ? workspaces_area.width : workspaces_area.width + 16
     implicitHeight: 20
-    radius: 10
-    color: !work2.isFocusedMonitor ? Colors.md3.on_primary: Colors.md3.on_primary_container
-
-    border.color: !work2.isFocusedMonitor ? Qt.darker(Colors.md3.on_primary, 0.7): Colors.md3.primary_fixed_dim
-    border.width: 1
+    radius: radiusNumber
+    color: !work2.isFocusedMonitor ? "transparent" : Colors.md3.primary
 
     Behavior on color {
         ColorAnimation {
@@ -54,7 +58,7 @@ Rectangle {
         id: workspaces_area
 
         anchors.centerIn: parent
-        spacing: -4
+        spacing: -6
 
         Repeater {
             model: Hyprland.workspaces
@@ -64,8 +68,7 @@ Rectangle {
 
                 required property var modelData
                 property bool hovered
-                Layout.preferredHeight: 7
-                Layout.alignment: Qt.AlignBaseline
+                Layout.preferredHeight:  7
                 visible: modelData.monitor.name === "DP-2" && modelData.name !== "special:magic"
                 state: modelData.focused ? "focused" : (modelData.activeWorkspace ? "" : ((workspaces.hovered ? "hovered" : "active")))
                 antialiasing: true
@@ -85,7 +88,7 @@ Rectangle {
 
                         PropertyChanges {
                             target: workspaces
-                            Layout.preferredWidth: 19
+                            Layout.preferredWidth: 17
                         }
 
                     },
@@ -119,10 +122,10 @@ Rectangle {
                 }
 
                 ShapePath {
-                    fillColor: !modelData.focused ? Colors.md3.primary_container : Colors.md3.primary_fixed_dim
+                    fillColor: modelData.focused ? Qt.darker(Colors.md3.on_primary, 0.4) : Qt.darker(Colors.md3.on_primary, .3)
                     strokeColor: Colors.md3.primary_fixed_dim
                     strokeWidth: 0
-                    startX: 8
+                    startX: 8 
                     startY: 0
 
                     PathLine {
@@ -131,18 +134,18 @@ Rectangle {
                     }
 
                     PathLine {
-                        x: 7 + workspaces.width - 17
+                        x: 7 + workspaces.width - 17 
                         y: 8
                     }
 
                     PathLine {
-                        x: 0
-                        y: 8
+                        x:  0
+                        y:  8
                     }
 
                     PathLine {
                         x: 8
-                        y: 0
+                        y: 0 
                     }
 
                 }
