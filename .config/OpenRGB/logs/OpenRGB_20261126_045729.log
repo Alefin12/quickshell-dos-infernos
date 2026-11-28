@@ -1,0 +1,78 @@
+    OpenRGB v1.1
+    Commit:  from 
+    Launched: 20261126_045729
+====================================================================================================
+
+[3         ][Info   ][ProfileManager] Found file: 1.json attempting to validate header
+[9         ][Info   ][ProfileManager] Found file: 1.json attempting to validate header
+[13        ][Info   ][NetworkClient] Connection attempt failed
+[67        ][Info   ]------------------------------------------------------
+[67        ][Info   ]|               Start device detection               |
+[67        ][Info   ]------------------------------------------------------
+[79        ][Info   ]------------------------------------------------------
+[79        ][Info   ]|             Detecting I2C interfaces               |
+[79        ][Info   ]------------------------------------------------------
+[79        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 1 (/dev/i2c-3) Device 1002:73DF Subsystem: 148C:2310
+[79        ][Info   ][DetectionManager] Registering I2C interface: SMBus PIIX4 adapter port 2 at 0b00 (/dev/i2c-10) Device 1022:790B Subsystem: 1849:FFFF
+[79        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU SMU 1 (/dev/i2c-1) Device 1002:73DF Subsystem: 148C:2310
+[79        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 2 (/dev/i2c-8) Device 1002:73DF Subsystem: 148C:2310
+[80        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 0 (/dev/i2c-6) Device 1002:73DF Subsystem: 148C:2310
+[80        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 2 (/dev/i2c-4) Device 1002:73DF Subsystem: 148C:2310
+[80        ][Info   ][DetectionManager] Registering I2C interface: SMBus PIIX4 adapter port 1 at 0b20 (/dev/i2c-11) Device 1022:790B Subsystem: 1849:FFFF
+[80        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 0 (/dev/i2c-2) Device 1002:73DF Subsystem: 148C:2310
+[80        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU SMU 0 (/dev/i2c-0) Device 1002:73DF Subsystem: 148C:2310
+[80        ][Info   ][DetectionManager] Registering I2C interface: SMBus PIIX4 adapter port 0 at 0b00 (/dev/i2c-9) Device 1022:790B Subsystem: 1849:FFFF
+[80        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 1 (/dev/i2c-7) Device 1002:73DF Subsystem: 148C:2310
+[80        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 3 (/dev/i2c-5) Device 1002:73DF Subsystem: 148C:2310
+[80        ][Info   ]------------------------------------------------------
+[80        ][Info   ]|               Detecting I2C devices                |
+[80        ][Info   ]------------------------------------------------------
+[732       ][Info   ]------------------------------------------------------
+[732       ][Info   ]|            Detecting I2C DRAM modules              |
+[732       ][Info   ]------------------------------------------------------
+[1618      ][Info   ][DetectionManager] Detected occupied slot 1, bus 9, type DDR4
+[2902      ][Info   ][DetectionManager] Detected occupied slot 2, bus 9, type DDR4
+[3942      ][Info   ]------------------------------------------------------
+[3942      ][Info   ]|               Detecting I2C PCI devices            |
+[3942      ][Info   ]------------------------------------------------------
+[3945      ][Info   ]------------------------------------------------------
+[3945      ][Info   ]|               Detecting HID devices                |
+[3945      ][Info   ]------------------------------------------------------
+[4056      ][Info   ][DetectionManager] Registering RGB controller Nollie 8CH
+[4123      ][Info   ][KLM] Created new Seventy Five percent ANSI QWERTY with 6 rows and 14 columns containing 74 keys
+[4123      ][Info   ][DetectionManager] Registering RGB controller AULA F75
+[4128      ][Info   ]------------------------------------------------------
+[4128      ][Info   ]|            Detecting libusb HID devices            |
+[4128      ][Info   ]------------------------------------------------------
+[4180      ][Info   ]------------------------------------------------------
+[4180      ][Info   ]|              Detecting other devices               |
+[4180      ][Info   ]------------------------------------------------------
+[4202      ][Info   ]------------------------------------------------------
+[4202      ][Info   ]|                Detection completed                 |
+[4202      ][Info   ]------------------------------------------------------
+[4208      ][Info   ][OpenRGBVisualMapPlugin] version 1.0 (1dde279ef57df315927e3c32aa7e0ad8bf9e39f8), build date 2026-09-11 19:51:16 -0500
+[4212      ][Info   ][OpenRGBVisualMapPlugin] Auto load: loading file v1
+[4230      ][Info   ][OpenRGBVisualMapPlugin] Auto load: loading file v2
+[4241      ][Info   ][OpenRGBVisualMapPlugin] Auto load: loading file v3
+[4251      ][Info   ][PluginManager] Registering RGB controller v1
+[4251      ][Info   ][PluginManager] Registering RGB controller v2
+[4257      ][Info   ][PluginManager] Registering RGB controller v3
+[4321      ][Warning][PluginManager] Plugin /home/bigboss/.config/OpenRGB/plugins/OpenRGBEffectsPlugin_1.0rc2_Linux_amd64_415dc20.so does not have a MetaData field, skipping.
+[4322      ][Warning][PluginManager] Plugin /home/bigboss/.config/OpenRGB/plugins/OpenRGBVisualMapPlugin_1.0rc2_Linux_amd64_320420d.so does not have a MetaData field, skipping.
+[4341      ][Info   ][OpenRGBEffectsPlugin] version 1.0 (0e0f1b4708c302bad4270ab62349b2efe5dcc439), build date 2026-09-12 01:21:49 -0500
+[4341      ][Info   ][OpenRGBEffectsPlugin] 58 effects registered
+[4357      ][Info   ][ProfileManager] Loading open_profile: 1
+[4486      ][Info   ][OpenRGBVisualMapPlugin] Recreate
+[4490      ][Info   ][OpenRGBVisualMapPlugin] Recreate done
+[4490      ][Info   ][OpenRGBVisualMapPlugin] Recreate
+[4494      ][Info   ][OpenRGBVisualMapPlugin] Recreate done
+[4494      ][Info   ][OpenRGBVisualMapPlugin] Recreate
+[4498      ][Info   ][OpenRGBVisualMapPlugin] Recreate done
+[1977935   ][Info   ][PluginManager] Unregistering RGB controller v1
+[1977935   ][Info   ][PluginManager] Unregistering RGB controller v2
+[1977935   ][Info   ][PluginManager] Unregistering RGB controller v3
+[1977935   ][Info   ][OpenRGBVisualMapPlugin] Clear
+[1977936   ][Info   ][OpenRGBVisualMapPlugin] Clear done
+[1977941   ][Info   ][OpenRGBEffectsPlugin] Unloading
+[1977948   ][Info   ][ProfileManager] Loading exit_profile: 1
+[1978220   ][Info   ][DetectionManager] Cleaning up detected devices

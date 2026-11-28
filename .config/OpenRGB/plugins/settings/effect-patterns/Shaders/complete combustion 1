@@ -1,0 +1,59 @@
+{
+    "AllowOnlyFirst": false,
+    "Brightness": 3,
+    "CustomSettings": {
+        "audio_settings": {
+            "amplitude": 100,
+            "audio_device": -1,
+            "avg_mode": 0,
+            "avg_size": 8,
+            "decay": 80,
+            "equalizer": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "filter_constant": 1.0,
+            "nrml_ofst": 0.03999999910593033,
+            "nrml_scl": 0.5,
+            "window_mode": 0
+        },
+        "height": 1,
+        "invert_time": false,
+        "shader_name": "some kind of bonfire",
+        "shader_program": {
+            "height": 1,
+            "main_pass": {
+                "fragment_shader": "//f0:x pos:\nfloat f0 = 0.5;\n//f1:y pos:\nfloat f1 = 0.5;\n//f2:ring size:\nfloat f2 = 0.8;\n\nfloat time = iTime;\nvec2 resolution = iResolution.xy;\n\nvoid mainImage( out vec4 fragColor, in vec2 fragCoord )\n{\n    float max_distance = 300.0/((resolution.x+resolution.y)/2.0) * 2. * f2;\n    float dx = (f0 - fragCoord.x/resolution.x);\n    float dy = (f1 - fragCoord.y/resolution.y);\n    float pixDist = sqrt(pow(dx,2.0)+pow(dy,2.0));\n\n    float color = 1.0-cos(2.0*3.14)*pixDist*5.0 ;\n    float highlight = sin((time-pixDist)*10.0)*(1.0-min(pixDist/max_distance,1.0));\n\n    fragColor = vec4(highlight * .5 + .1 , highlight * .3 , highlight * .2 ,1.0);\n}\n",
+                "texture_path": "",
+                "type": 2
+            },
+            "passes": [],
+            "version": "110",
+            "width": 72
+        },
+        "show_rendering": true,
+        "use_audio": false,
+        "width": 72
+    },
+    "EffectClassName": "Shaders",
+    "FPS": 60,
+    "RandomColors": false,
+    "Slider2Val": 1,
+    "Speed": 190,
+    "Temperature": 100,
+    "Tint": 100
+}

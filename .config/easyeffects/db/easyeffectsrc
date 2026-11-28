@@ -1,0 +1,16 @@
+[StreamInputs]
+inputDevice=alsa_input.usb-3142_Fifine_Microphone-00.mono-fallback
+listenToMic=true
+plugins=rnnoise#1
+pluginsListWidth=288
+visiblePage=pluginsPage
+visiblePlugin=rnnoise#1
+
+[StreamOutputs]
+blocklist=Zen,WEBRTC VoiceEngine,discord
+outputDevice=alsa_output.usb-Compx_Studio_Pro_WHG03P_Studio_Pro_WHG03P2-00.iec958-stereo
+
+[Window]
+height=680
+visiblePage=inputPage
+width=1261

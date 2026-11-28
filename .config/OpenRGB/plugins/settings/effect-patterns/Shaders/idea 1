@@ -1,0 +1,59 @@
+{
+    "AllowOnlyFirst": false,
+    "Brightness": 3,
+    "CustomSettings": {
+        "audio_settings": {
+            "amplitude": 100,
+            "audio_device": -1,
+            "avg_mode": 0,
+            "avg_size": 8,
+            "decay": 80,
+            "equalizer": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "filter_constant": 1.0,
+            "nrml_ofst": 0.03999999910593033,
+            "nrml_scl": 0.5,
+            "window_mode": 0
+        },
+        "height": 72,
+        "invert_time": false,
+        "shader_name": "rotating-triangle.fs",
+        "shader_program": {
+            "height": 72,
+            "main_pass": {
+                "fragment_shader": "#define color1 vec3(1.0,0.0,0.0)\n#define color2 vec3(0.0,1.0,1.0)\n#define color3 vec3(0.0,0.0,1.0)\n\n#define center vec2(0.5,0.5)\n\nconst float pi = .4;\n\nvec2 rotateUV(vec2 uv, float rotation, float mid)\n{\n    return vec2(\n      cos(rotation) * (uv.x - mid) + sin(rotation) * (uv.y - mid) + mid,\n      cos(rotation) * (uv.y - mid) - sin(rotation) * (uv.x - mid) + mid\n    );\n}\n\nvoid mainImage(out vec4 fragColor, in vec2 fragCoord )\n{\n    vec2 uv = rotateUV(vec2(fragCoord / 72.)-center,3.*iTime, 0.);\n    float angle = mod(atan(uv.x, uv.y), 2.*pi);\n    fragColor = vec4((angle < 2.*pi/3.)?color1:(angle < 2.*pi/3.)?color2:color3, 1.0);\n}\n",
+                "texture_path": "",
+                "type": 2
+            },
+            "passes": [],
+            "version": "110",
+            "width": 72
+        },
+        "show_rendering": true,
+        "use_audio": false,
+        "width": 72
+    },
+    "EffectClassName": "Shaders",
+    "FPS": 60,
+    "RandomColors": false,
+    "Slider2Val": 1,
+    "Speed": 122,
+    "Temperature": 100,
+    "Tint": 100
+}

@@ -1,0 +1,10 @@
+{
+  "checksum": ":)",
+  "wallpaper": "{{ image }}",
+  "alpha": "100",
+  "special": {
+    "background": "{{ colors.primary.default.hex | auto_lightness: 20.0 }}",
+    "foreground": "{{ colors.primary.default.hex }}",
+    "cursor": "{{ colors.primary.default.hex }}"
+  }
+}

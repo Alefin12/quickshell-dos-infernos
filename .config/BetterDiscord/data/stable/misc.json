@@ -1,0 +1,10 @@
+{
+    "version": "1.14.6",
+    "drawerStates": {
+        "settings": {
+            "addons": false,
+            "store": false,
+            "window": true
+        }
+    }
+}

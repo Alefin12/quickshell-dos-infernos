@@ -1,0 +1,457 @@
+{
+    "controllers": [
+        {
+            "active_mode": 0,
+            "colors": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "configuration": null,
+            "description": "Nollie Controller Device",
+            "display_name": "",
+            "flags": 1,
+            "leds": [
+                {
+                    "name": "Channel 1, LED 0"
+                },
+                {
+                    "name": "Channel 1, LED 1"
+                },
+                {
+                    "name": "Channel 1, LED 2"
+                },
+                {
+                    "name": "Channel 1, LED 3"
+                },
+                {
+                    "name": "Channel 1, LED 4"
+                },
+                {
+                    "name": "Channel 1, LED 5"
+                },
+                {
+                    "name": "Channel 1, LED 6"
+                },
+                {
+                    "name": "Channel 1, LED 7"
+                },
+                {
+                    "name": "Channel 5, LED 0"
+                },
+                {
+                    "name": "Channel 5, LED 1"
+                },
+                {
+                    "name": "Channel 5, LED 2"
+                },
+                {
+                    "name": "Channel 5, LED 3"
+                },
+                {
+                    "name": "Channel 5, LED 4"
+                },
+                {
+                    "name": "Channel 5, LED 5"
+                },
+                {
+                    "name": "Channel 5, LED 6"
+                },
+                {
+                    "name": "Channel 5, LED 7"
+                },
+                {
+                    "name": "Channel 5, LED 8"
+                },
+                {
+                    "name": "Channel 5, LED 9"
+                },
+                {
+                    "name": "Channel 5, LED 10"
+                },
+                {
+                    "name": "Channel 5, LED 11"
+                },
+                {
+                    "name": "Channel 5, LED 12"
+                },
+                {
+                    "name": "Channel 5, LED 13"
+                },
+                {
+                    "name": "Channel 5, LED 14"
+                },
+                {
+                    "name": "Channel 5, LED 15"
+                },
+                {
+                    "name": "Channel 5, LED 16"
+                },
+                {
+                    "name": "Channel 5, LED 17"
+                },
+                {
+                    "name": "Channel 5, LED 18"
+                },
+                {
+                    "name": "Channel 5, LED 19"
+                },
+                {
+                    "name": "Channel 5, LED 20"
+                },
+                {
+                    "name": "Channel 5, LED 21"
+                },
+                {
+                    "name": "Channel 5, LED 22"
+                },
+                {
+                    "name": "Channel 5, LED 23"
+                },
+                {
+                    "name": "Channel 6, LED 0"
+                },
+                {
+                    "name": "Channel 6, LED 1"
+                },
+                {
+                    "name": "Channel 6, LED 2"
+                },
+                {
+                    "name": "Channel 6, LED 3"
+                },
+                {
+                    "name": "Channel 6, LED 4"
+                },
+                {
+                    "name": "Channel 6, LED 5"
+                },
+                {
+                    "name": "Channel 6, LED 6"
+                },
+                {
+                    "name": "Channel 6, LED 7"
+                },
+                {
+                    "name": "Channel 6, LED 8"
+                },
+                {
+                    "name": "Channel 6, LED 9"
+                },
+                {
+                    "name": "Channel 6, LED 10"
+                },
+                {
+                    "name": "Channel 6, LED 11"
+                },
+                {
+                    "name": "Channel 6, LED 12"
+                },
+                {
+                    "name": "Channel 6, LED 13"
+                },
+                {
+                    "name": "Channel 6, LED 14"
+                },
+                {
+                    "name": "Channel 6, LED 15"
+                },
+                {
+                    "name": "Channel 6, LED 16"
+                },
+                {
+                    "name": "Channel 6, LED 17"
+                },
+                {
+                    "name": "Channel 6, LED 18"
+                },
+                {
+                    "name": "Channel 6, LED 19"
+                },
+                {
+                    "name": "Channel 6, LED 20"
+                },
+                {
+                    "name": "Channel 6, LED 21"
+                },
+                {
+                    "name": "Channel 6, LED 22"
+                },
+                {
+                    "name": "Channel 6, LED 23"
+                },
+                {
+                    "name": "Channel 6, LED 24"
+                },
+                {
+                    "name": "Channel 6, LED 25"
+                },
+                {
+                    "name": "Channel 6, LED 26"
+                },
+                {
+                    "name": "Channel 6, LED 27"
+                },
+                {
+                    "name": "Channel 6, LED 28"
+                },
+                {
+                    "name": "Channel 6, LED 29"
+                },
+                {
+                    "name": "Channel 6, LED 30"
+                },
+                {
+                    "name": "Channel 6, LED 31"
+                },
+                {
+                    "name": "Channel 6, LED 32"
+                },
+                {
+                    "name": "Channel 6, LED 33"
+                },
+                {
+                    "name": "Channel 6, LED 34"
+                },
+                {
+                    "name": "Channel 6, LED 35"
+                },
+                {
+                    "name": "Channel 6, LED 36"
+                },
+                {
+                    "name": "Channel 6, LED 37"
+                },
+                {
+                    "name": "Channel 6, LED 38"
+                },
+                {
+                    "name": "Channel 6, LED 39"
+                }
+            ],
+            "location": "HID: /dev/hidraw10",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                }
+            ],
+            "name": "Nollie 8CH",
+            "serial": "CDAB8D5AA7BC01C3",
+            "type": 4,
+            "vendor": "Nollie",
+            "version": "",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 4158,
+                    "leds_count": 8,
+                    "leds_max": 126,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Channel 1",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 62,
+                    "leds_count": 0,
+                    "leds_max": 126,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Channel 2",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 62,
+                    "leds_count": 0,
+                    "leds_max": 126,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Channel 3",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 62,
+                    "leds_count": 0,
+                    "leds_max": 126,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Channel 4",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 4158,
+                    "leds_count": 24,
+                    "leds_max": 126,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Channel 5",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 86078,
+                    "leds_count": 40,
+                    "leds_max": 126,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Channel 6",
+                    "segments": [
+                        {
+                            "flags": 0,
+                            "leds_count": 16,
+                            "matrix_map": {
+                                "height": 0,
+                                "width": 0
+                            },
+                            "name": "Segment 1",
+                            "start_idx": 0,
+                            "type": 1
+                        },
+                        {
+                            "flags": 0,
+                            "leds_count": 24,
+                            "matrix_map": {
+                                "height": 0,
+                                "width": 0
+                            },
+                            "name": "Segment 2",
+                            "start_idx": 16,
+                            "type": 1
+                        }
+                    ],
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 62,
+                    "leds_count": 0,
+                    "leds_max": 126,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Channel 7",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 62,
+                    "leds_count": 0,
+                    "leds_max": 126,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Channel 8",
+                    "type": 1
+                }
+            ]
+        }
+    ],
+    "profile_name": "Controller Configuration",
+    "profile_version": 6
+}
